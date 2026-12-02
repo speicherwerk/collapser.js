@@ -33,8 +33,3 @@ script before loading it (locally). The list shows the default value.
 
 Note that if any of the values are supposed to be have false-ish value (e. g.
 empty string) changing it locally by pre-defining it won't work.
-
-## License
-
-This was such a miniscule amount of work and is also the canonical solution so
-the license is »whatever«. Do with the code _whatever_ you please.
